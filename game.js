@@ -116,7 +116,7 @@ class Game {
     }
 
     update(secondsPassed) {
-        this.spawnTime = Math.max(0.35, 1.1 - this.score * 0.02);
+        this.spawnTime = Math.max(0.36, 1.1 - this.score * 0.02);
         this.catcher.update(secondsPassed, this.width);
 
         // TODO: Spawn falling objects and obstacles.
@@ -201,7 +201,7 @@ class Game {
     }
 
     spawnItems(secondsPassed) {
-        let speedBonus = Math.min(this.score * 2, 480)
+        let speedBonus = Math.min(this.score * 0.5, 480)
         this.spawnTimer += secondsPassed;
         this.slowObjectTimer += secondsPassed;
 
